@@ -24,10 +24,10 @@
 
 ## 反馈至
 
-### 反馈至`收集表格`
+### 反馈至`YuanHub`---推荐方式
 
-  1. 点开[此问卷连接](https://my.feishu.cn/share/base/form/shrcn0WVk6snsY0GJ5CbOxKE0oe)，按照表格内容填写即可；
-  2. 记得留下你的ID，我们解决完成会在频道/QQ群艾特你哦，或者问题需要跟进也要联系上你。
+  1. 点开[YuanHub反馈渠道](https://beta-hub.maayuan.com/feedback)，选择MaaYuan后进行填写即可；
+  2. 反馈后，程序老师和运营老师会查看问题并进行回复，可实时查收反馈进度，并追加描述、日志，便于更好的解决问题。
 
 ### 反馈至`频道-发帖区`
 
